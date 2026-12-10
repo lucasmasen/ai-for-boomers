@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI for Everyone — Classic Mac Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Menu Bar -->
+  <header class="menu-bar">
+    <div class="menu-bar-inner">
+      <span class="apple-menu">&#63743;</span>
+      <nav class="menus">
+        <button class="menu-item" data-menu="file">File</button>
+        <button class="menu-item" data-menu="topics">Topics</button>
+        <button class="menu-item" data-menu="help">Help</button>
+      </nav>
+      <span class="menu-clock" id="clock">9:41 AM</span>
+    </div>
+  </header>
+
+  <!-- Desktop -->
+  <main class="desktop" id="desktop">
+    <!-- Welcome Window (always visible on load) -->
+    <section class="mac-window welcome-window" id="welcome-window" style="top: 60px; left: 50%; transform: translateX(-50%);">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Welcome to AI!</span>
+        <button class="close-box" aria-label="Close window" data-close="welcome-window"></button>
+      </div>
+      <div class="window-content">
+        <h1 class="rainbow-text">Learn AI the Easy Way</h1>
+        <p class="lead">Hello! This friendly guide helps you understand Artificial Intelligence — no tech degree required.</p>
+        <p class="lead">Think of AI like a very smart assistant that reads and writes. You type a question, it gives you an answer. That's it!</p>
+        <p class="lead">Ready to go deeper? Explore how AI can lighten daily chores, bring you closer to family, help you build something new, and more.</p>
+        <div class="button-row">
+          <button class="mac-button primary" data-open="explore-topics">✨ Explore Life Topics</button>
+          <button class="mac-button primary" data-open="what-is-ai">What is AI?</button>
+          <button class="mac-button" data-open="cheat-sheet">📄 Cheat Sheet</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desktop Icons — Left: Life Topics -->
+    <div class="desktop-icons desktop-icons-left">
+      <button class="desktop-icon desktop-icon-featured" data-open="explore-topics">
+        <span class="icon">✨</span>
+        <span class="icon-label">Explore Topics</span>
+      </button>
+      <button class="desktop-icon" data-open="daily-life">
+        <span class="icon">🏠</span>
+        <span class="icon-label">Daily Life</span>
+      </button>
+      <button class="desktop-icon" data-open="loved-ones">
+        <span class="icon">❤️</span>
+        <span class="icon-label">Loved Ones</span>
+      </button>
+      <button class="desktop-icon" data-open="build-apps">
+        <span class="icon">🔨</span>
+        <span class="icon-label">Build Apps</span>
+      </button>
+      <button class="desktop-icon" data-open="health-body">
+        <span class="icon">🌿</span>
+        <span class="icon-label">Health & Body</span>
+      </button>
+      <button class="desktop-icon" data-open="home-chores">
+        <span class="icon">🧹</span>
+        <span class="icon-label">Home & Chores</span>
+      </button>
+      <button class="desktop-icon" data-open="memory-mind">
+        <span class="icon">📔</span>
+        <span class="icon-label">Memory & Mind</span>
+      </button>
+      <button class="desktop-icon" data-open="finances-paperwork">
+        <span class="icon">📋</span>
+        <span class="icon-label">Finances</span>
+      </button>
+      <button class="desktop-icon" data-open="hobbies-travel">
+        <span class="icon">✈️</span>
+        <span class="icon-label">Hobbies & Travel</span>
+      </button>
+      <button class="desktop-icon" data-open="hidden-gems">
+        <span class="icon">💎</span>
+        <span class="icon-label">Didn't Know</span>
+      </button>
+      <button class="desktop-icon" data-open="cheat-sheet">
+        <span class="icon">📄</span>
+        <span class="icon-label">Cheat Sheet</span>
+      </button>
+    </div>
+
+    <!-- Desktop Icons — Right: Basics -->
+    <div class="desktop-icons">
+      <button class="desktop-icon" data-open="what-is-ai">
+        <span class="icon icon-brain">🧠</span>
+        <span class="icon-label">What is AI?</span>
+      </button>
+      <button class="desktop-icon" data-open="getting-started">
+        <span class="icon icon-start">🚀</span>
+        <span class="icon-label">Get Started</span>
+      </button>
+      <button class="desktop-icon" data-open="chat-guide">
+        <span class="icon icon-chat">💬</span>
+        <span class="icon-label">How to Chat</span>
+      </button>
+      <button class="desktop-icon" data-open="tips">
+        <span class="icon icon-tips">💡</span>
+        <span class="icon-label">Tips & Tricks</span>
+      </button>
+      <button class="desktop-icon" data-open="safety">
+        <span class="icon icon-safe">🛡️</span>
+        <span class="icon-label">Stay Safe</span>
+      </button>
+      <button class="desktop-icon" data-open="glossary">
+        <span class="icon icon-book">📖</span>
+        <span class="icon-label">Glossary</span>
+      </button>
+    </div>
+
+    <!-- What is AI Window -->
+    <section class="mac-window hidden" id="what-is-ai" style="top: 80px; left: 10%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">What is AI?</span>
+        <button class="close-box" aria-label="Close window" data-close="what-is-ai"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">What is Artificial Intelligence?</h2>
+        <div class="info-box">
+          <p><strong>AI</strong> stands for <strong>Artificial Intelligence</strong>. It's computer software that can understand language, answer questions, write emails, summarize articles, and help with everyday tasks.</p>
+        </div>
+        <h3>Think of it like this:</h3>
+        <ul class="big-list">
+          <li>📞 <strong>A helpful phone operator</strong> — you ask, it answers</li>
+          <li>✍️ <strong>A writing assistant</strong> — helps draft letters, recipes, or birthday cards</li>
+          <li>🔍 <strong>A research librarian</strong> — finds information quickly</li>
+          <li>🎨 <strong>A creative partner</strong> — brainstorms ideas with you</li>
+        </ul>
+        <div class="alert-box">
+          <strong>Important:</strong> AI is a tool, not a person. It's very helpful, but it can make mistakes — always double-check important info!
+        </div>
+        <button class="mac-button" data-open="getting-started">Next: Get Started →</button>
+      </div>
+    </section>
+
+    <!-- Getting Started Window -->
+    <section class="mac-window hidden" id="getting-started" style="top: 100px; left: 20%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Getting Started</span>
+        <button class="close-box" aria-label="Close window" data-close="getting-started"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Your First 5 Steps</h2>
+        <div class="step-cards">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h4>Pick a free AI tool</h4>
+            <p>Try <strong>ChatGPT</strong> (chat.openai.com), <strong>Claude</strong> (claude.ai), or <strong>Google Gemini</strong> (gemini.google.com). All have free versions!</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h4>Create an account</h4>
+            <p>Use your email address. Pick a strong password you haven't used elsewhere. It's like signing up for any website.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h4>Find the chat box</h4>
+            <p>Look for a big text box at the bottom that says "Message" or "Ask anything." That's where you type!</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">4</span>
+            <h4>Ask your first question</h4>
+            <p>Try: <em>"Explain what artificial intelligence is in simple terms"</em> or <em>"Help me write a thank-you note to my neighbor."</em></p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">5</span>
+            <h4>Keep the conversation going</h4>
+            <p>Didn't get what you wanted? Say "Can you make that shorter?" or "Explain that like I'm new to computers."</p>
+          </div>
+        </div>
+        <button class="mac-button" data-open="chat-guide">Next: How to Chat →</button>
+      </div>
+    </section>
+
+    <!-- How to Chat Window -->
+    <section class="mac-window hidden" id="chat-guide" style="top: 90px; left: 30%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">How to Chat with AI</span>
+        <button class="close-box" aria-label="Close window" data-close="chat-guide"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Talking to AI — It's Like Texting a Friend</h2>
+        <p class="lead">You don't need special commands. Just type naturally, like you're writing an email or a text message.</p>
+
+        <h3>✅ Good examples to try:</h3>
+        <div class="example-box good">
+          <p>"Write a birthday message for my 8-year-old grandson who loves dinosaurs."</p>
+          <p>"Summarize this article in 3 bullet points: [paste the article]"</p>
+          <p>"What's a good recipe for chicken soup? I have carrots, celery, and chicken thighs."</p>
+          <p>"Help me understand my Medicare statement — what does 'deductible' mean?"</p>
+        </div>
+
+        <h3>💬 Pro tip: Be specific!</h3>
+        <div class="compare-box">
+          <div class="compare-bad">
+            <strong>Vague:</strong> "Tell me about gardening"
+          </div>
+          <div class="compare-good">
+            <strong>Better:</strong> "I'm planting tomatoes in zone 7. When should I start seeds indoors?"
+          </div>
+        </div>
+
+        <h3>🔄 You can always ask follow-ups:</h3>
+        <ul class="big-list">
+          <li>"Make it friendlier"</li>
+          <li>"Shorter please"</li>
+          <li>"Can you explain that again, more simply?"</li>
+          <li>"Give me 3 different options"</li>
+        </ul>
+        <button class="mac-button" data-open="tips">Next: Tips & Tricks →</button>
+      </div>
+    </section>
+
+    <!-- Tips Window -->
+    <section class="mac-window hidden" id="tips" style="top: 70px; left: 15%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Tips & Tricks</span>
+        <button class="close-box" aria-label="Close window" data-close="tips"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Handy Tips for Success</h2>
+        <div class="tip-grid">
+          <div class="tip-block tip-blue">
+            <h4>📝 Save good answers</h4>
+            <p>Copy and paste helpful responses into a Notes app or Word document for later.</p>
+          </div>
+          <div class="tip-block tip-green">
+            <h4>🎯 One task at a time</h4>
+            <p>Ask one clear question per message. You'll get better answers than cramming 10 questions in one.</p>
+          </div>
+          <div class="tip-block tip-purple">
+            <h4>📸 Try photos!</h4>
+            <p>Many AI tools let you upload pictures. Snap a photo of a plant, recipe, or document and ask about it.</p>
+          </div>
+          <div class="tip-block tip-orange">
+            <h4>🔁 Start fresh</h4>
+            <p>Confused by a long conversation? Click "New Chat" to start over with a clean slate.</p>
+          </div>
+          <div class="tip-block tip-pink">
+            <h4>🗣️ Use your voice</h4>
+            <p>On phones and tablets, look for a microphone icon — you can speak instead of type!</p>
+          </div>
+          <div class="tip-block tip-yellow">
+            <h4>⏰ Take your time</h4>
+            <p>There's no rush. Read the answer, think about it, then ask a follow-up if needed.</p>
+          </div>
+        </div>
+
+        <h3>Try it yourself!</h3>
+        <div class="practice-box">
+          <p>Type a practice question below (this stays on your computer — nothing is sent anywhere):</p>
+          <textarea id="practice-input" class="mac-textarea" rows="3" placeholder="Example: Help me plan a weekly menu for two people..."></textarea>
+          <button class="mac-button primary" id="practice-btn">See Example Response</button>
+          <div id="practice-response" class="practice-response hidden"></div>
+        </div>
+        <button class="mac-button" data-open="safety">Next: Stay Safe →</button>
+      </div>
+    </section>
+
+    <!-- Safety Window -->
+    <section class="mac-window hidden" id="safety" style="top: 110px; left: 25%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Stay Safe Online</span>
+        <button class="close-box" aria-label="Close window" data-close="safety"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Smart & Safe AI Use</h2>
+        <div class="alert-box alert-red">
+          <strong>Never share:</strong> Social Security numbers, passwords, bank account info, or credit card numbers with any AI tool.
+        </div>
+        <ul class="big-list safety-list">
+          <li>✅ <strong>Do</strong> use AI for writing help, learning, recipes, and brainstorming</li>
+          <li>✅ <strong>Do</strong> verify medical, legal, or financial advice with a real professional</li>
+          <li>✅ <strong>Do</strong> double-check facts — AI can be confidently wrong</li>
+          <li>❌ <strong>Don't</strong> trust AI for emergency medical decisions</li>
+          <li>❌ <strong>Don't</strong> click links AI gives you without checking they look legitimate</li>
+          <li>❌ <strong>Don't</strong> assume AI remembers you forever — start new chats for sensitive topics</li>
+        </ul>
+        <div class="info-box">
+          <p><strong>Remember:</strong> Reputable AI companies (OpenAI, Google, Anthropic) won't ask for your password by email. If something feels off, close the tab and ask a family member for help.</p>
+        </div>
+        <button class="mac-button" data-open="glossary">Next: Glossary →</button>
+      </div>
+    </section>
+
+    <!-- Glossary Window -->
+    <section class="mac-window hidden" id="glossary" style="top: 85px; left: 35%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Glossary</span>
+        <button class="close-box" aria-label="Close window" data-close="glossary"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Simple Definitions</h2>
+        <dl class="glossary-list">
+          <dt>AI / Artificial Intelligence</dt>
+          <dd>Computer software that can understand and generate human language.</dd>
+          <dt>Chatbot</dt>
+          <dd>A program you talk to by typing messages back and forth.</dd>
+          <dt>Prompt</dt>
+          <dd>Another word for the question or instruction you type to AI.</dd>
+          <dt>LLM (Large Language Model)</dt>
+          <dd>The "brain" behind tools like ChatGPT — trained on lots of text to understand language.</dd>
+          <dt>Hallucination</dt>
+          <dd>When AI makes up facts that sound real but aren't true. Always verify!</dd>
+          <dt>Token</dt>
+          <dd>How AI measures text length — roughly 3/4 of a word. Don't worry about this day-to-day.</dd>
+          <dt>Context Window</dt>
+          <dd>How much of your conversation the AI can "remember" at once.</dd>
+          <dt>API</dt>
+          <dd>A way for programs to talk to each other — you can ignore this unless you're building apps!</dd>
+        </dl>
+        <div class="button-row">
+          <button class="mac-button primary" data-open="explore-topics">✨ Explore More Topics</button>
+          <button class="mac-button primary" data-open="welcome-window">🏠 Back to Welcome</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPLORE TOPICS HUB ========== -->
+    <section class="mac-window hidden window-wide" id="explore-topics" style="top: 50px; left: 50%; transform: translateX(-50%);">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Explore Life Topics</span>
+        <button class="close-box" aria-label="Close window" data-close="explore-topics"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">What Would You Like AI to Help With?</h2>
+        <p class="lead">Pick a topic below. Each guide includes real examples, copy-paste prompts, and a gentle step-by-step plan to make life easier on your body and mind.</p>
+
+        <div class="topic-hub-grid">
+          <button class="topic-card topic-daily" data-open="daily-life">
+            <span class="topic-emoji">🏠</span>
+            <strong>Daily Life</strong>
+            <span>Meals, shopping, routines — less decision fatigue every day</span>
+            <span class="benefit-tag">Easier on your mind</span>
+          </button>
+          <button class="topic-card topic-loved" data-open="loved-ones">
+            <span class="topic-emoji">❤️</span>
+            <strong>Loved Ones</strong>
+            <span>Letters, calls, memory books — stay close across any distance</span>
+            <span class="benefit-tag">Easier on your heart</span>
+          </button>
+          <button class="topic-card topic-apps" data-open="build-apps">
+            <span class="topic-emoji">🔨</span>
+            <strong>Build Apps</strong>
+            <span>Turn an idea into something real — no coding experience needed</span>
+            <span class="benefit-tag">Easier with AI as partner</span>
+          </button>
+          <button class="topic-card topic-health" data-open="health-body">
+            <span class="topic-emoji">🌿</span>
+            <strong>Health & Body</strong>
+            <span>Doctor prep, gentle movement, sleep — support, not replacement</span>
+            <span class="benefit-tag">Easier on your body</span>
+          </button>
+          <button class="topic-card topic-home" data-open="home-chores">
+            <span class="topic-emoji">🧹</span>
+            <strong>Home & Chores</strong>
+            <span>Recipes, organizing, repairs — less standing and searching</span>
+            <span class="benefit-tag">Easier on your joints</span>
+          </button>
+          <button class="topic-card topic-memory" data-open="memory-mind">
+            <span class="topic-emoji">📔</span>
+            <strong>Memory & Mind</strong>
+            <span>Memoirs, journaling, stories — keep your history alive</span>
+            <span class="benefit-tag">Easier on your memory</span>
+          </button>
+          <button class="topic-card topic-money" data-open="finances-paperwork">
+            <span class="topic-emoji">📋</span>
+            <strong>Finances & Paperwork</strong>
+            <span>Bills, letters, documents — understand before you decide</span>
+            <span class="benefit-tag">Easier on your stress</span>
+          </button>
+          <button class="topic-card topic-hobbies" data-open="hobbies-travel">
+            <span class="topic-emoji">✈️</span>
+            <strong>Hobbies & Travel</strong>
+            <span>Trips, genealogy, new skills — adventure at your pace</span>
+            <span class="benefit-tag">Easier on planning</span>
+          </button>
+          <button class="topic-card topic-gems" data-open="hidden-gems">
+            <span class="topic-emoji">💎</span>
+            <strong>Didn't Know to Ask</strong>
+            <span>Loneliness, caregiving, scams, moving — surprises AI can help with</span>
+            <span class="benefit-tag">Easier when you're stuck</span>
+          </button>
+          <button class="topic-card topic-care" data-open="caregiving">
+            <span class="topic-emoji">🤝</span>
+            <strong>Caregiving</strong>
+            <span>Supporting a spouse or parent — organize without burning out</span>
+            <span class="benefit-tag">Easier on caregivers</span>
+          </button>
+        </div>
+
+        <div class="button-row">
+          <button class="mac-button" data-open="cheat-sheet">📄 Printable Cheat Sheet</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DAILY LIFE ========== -->
+    <section class="mac-window hidden window-wide" id="daily-life" style="top: 70px; left: 8%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">AI in Daily Life</span>
+        <button class="close-box" aria-label="Close window" data-close="daily-life"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Make Ordinary Days Lighter</h2>
+        <p class="lead">AI won't replace your judgment — it handles the small decisions that drain your energy: what's for dinner, what's on the grocery list, what to do Tuesday morning.</p>
+
+        <div class="info-box">
+          <strong>Good for:</strong> Meal planning, shopping lists, morning routines, remembering appointments, simplifying overwhelming to-do lists.
+        </div>
+
+        <h3>Your 4-Week Gentle Integration Plan</h3>
+        <div class="integration-path">
+          <div class="path-step">
+            <span class="path-week">Week 1</span>
+            <div class="path-content">
+              <h4>One question a day</h4>
+              <p>Ask AI one small thing each morning — today's weather outfit, or a 10-minute breakfast idea. Use voice on your phone if typing is hard on your hands.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Week 2</span>
+            <div class="path-content">
+              <h4>Plan meals for 3 days</h4>
+              <p>Give AI your dietary needs and what's in the pantry. Let it suggest simple meals so you're not staring into the fridge at 5 PM.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Week 3</span>
+            <div class="path-content">
+              <h4>Build a shopping list</h4>
+              <p>After meal planning, ask AI to turn it into a grocery list organized by store aisle. Print it or read it on your phone at the store.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Week 4</span>
+            <div class="path-content">
+              <h4>Create a weekly rhythm</h4>
+              <p>Ask AI to draft a gentle weekly schedule: laundry day, walk day, call-the-grandkids day. Adjust until it fits <em>your</em> energy levels.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Try These Prompts (copy & paste)</h3>
+        <div class="prompt-copy">"I'm cooking for two. I have chicken, rice, and frozen broccoli. Give me a simple one-pan dinner with minimal standing time."</div>
+        <div class="prompt-copy">"Make a grocery list for 5 easy dinners this week. I'm watching sodium and prefer fewer than 8 ingredients per meal."</div>
+        <div class="prompt-copy">"I get overwhelmed by to-do lists. Help me pick the 3 most important things to do today, and move the rest to later this week."</div>
+        <div class="prompt-copy">"Create a gentle morning routine for someone with stiff knees — include stretching I can do sitting down."</div>
+
+        <h3>Real Ways This Helps Your Body & Mind</h3>
+        <ul class="big-list">
+          <li>🧠 <strong>Less decision fatigue</strong> — fewer "what now?" moments draining your mental battery</li>
+          <li>🦵 <strong>Less standing</strong> — plan meals before you're hungry and tired</li>
+          <li>😌 <strong>Less anxiety</strong> — a written plan feels manageable instead of overwhelming</li>
+          <li>⏰ <strong>More rest</strong> — batch decisions once instead of all day long</li>
+        </ul>
+        <div class="button-row">
+          <button class="mac-button" data-open="loved-ones">Next: Loved Ones →</button>
+          <button class="mac-button" data-open="explore-topics">← All Topics</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LOVED ONES ========== -->
+    <section class="mac-window hidden window-wide" id="loved-ones" style="top: 80px; left: 12%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Connect with Loved Ones</span>
+        <button class="close-box" aria-label="Close window" data-close="loved-ones"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Bring Family Closer with AI's Help</h2>
+        <p class="lead">Distance, busy schedules, and "I don't know what to say" shouldn't keep you from the people you love. AI helps you find the words, plan the moments, and preserve memories.</p>
+
+        <div class="tip-grid">
+          <div class="tip-block tip-pink">
+            <h4>💌 Write from the heart</h4>
+            <p>Draft birthday cards, thank-you notes, or "just thinking of you" emails. You edit the final version so it still sounds like <em>you</em>.</p>
+          </div>
+          <div class="tip-block tip-blue">
+            <h4>📞 Video call confidence</h4>
+            <p>Ask AI for conversation starters before calling grandkids. "What questions might a 10-year-old enjoy?" removes awkward silences.</p>
+          </div>
+          <div class="tip-block tip-purple">
+            <h4>📸 Memory books</h4>
+            <p>Describe old photos and AI helps write captions. Turn stories into a family history document to share.</p>
+          </div>
+          <div class="tip-block tip-green">
+            <h4>🌍 Bridge language gaps</h4>
+            <p>AI can translate messages (always have a bilingual family member double-check important ones).</p>
+          </div>
+        </div>
+
+        <h3>Your Step-by-Step Connection Plan</h3>
+        <div class="step-cards">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h4>Pick one person this week</h4>
+            <p>Start with whoever you'd most like to hear from — a grandchild, old friend, or sibling across the country.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h4>Ask AI for a draft message</h4>
+            <p>Share a memory or ask a question. Example: "Help me write a short email to my granddaughter about her piano recital."</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h4>Personalize it</h4>
+            <p>Add one specific detail only you would know — a nickname, an inside joke, a shared memory. That's what makes it real.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">4</span>
+            <h4>Schedule regular touchpoints</h4>
+            <p>Ask AI to suggest a simple monthly plan: "First Sunday — call Tom. Third Thursday — email the grandkids a photo story."</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">5</span>
+            <h4>Build a family story project</h4>
+            <p>Record memories verbally (phone voice memo), then ask AI to organize them into chapters. A gift they'll treasure forever.</p>
+          </div>
+        </div>
+
+        <h3>Prompts to Try</h3>
+        <div class="prompt-copy">"Help me write a warm birthday message for my 40-year-old son who loves fishing and dad jokes. Keep it under 100 words."</div>
+        <div class="prompt-copy">"I'm about to video call my 7-year-old grandson. Give me 5 fun questions to ask that aren't 'how was school?'"</div>
+        <div class="prompt-copy">"I remember summers at my grandmother's farm in Iowa. Ask me interview questions to help me write her story for my family."</div>
+        <div class="prompt-copy">"Turn these bullet points into a short letter I can print and mail: [paste your notes]"</div>
+
+        <div class="info-box">
+          <strong>Tip:</strong> AI gives you a starting point. The love comes from <em>you</em> adding the personal touches. Never send something that doesn't feel like your voice.
+        </div>
+        <div class="button-row">
+          <button class="mac-button" data-open="build-apps">Next: Build Apps →</button>
+          <button class="mac-button" data-open="explore-topics">← All Topics</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BUILD APPS ========== -->
+    <section class="mac-window hidden window-wide" id="build-apps" style="top: 60px; left: 18%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">How Do I Build Apps?</span>
+        <button class="close-box" aria-label="Close window" data-close="build-apps"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Yes, You Can Build Something — With AI as Your Partner</h2>
+        <p class="lead">You don't need a computer science degree. Today's AI tools let you <em>describe</em> what you want in plain English, and they help build it. Think of it like dictating a letter — except the letter becomes a working app or website.</p>
+
+        <div class="alert-box">
+          <strong>Honest truth:</strong> You'll still need patience and curiosity. But you no longer need to memorize programming languages or spend years in school. Start small. A family recipe book beats a complex social network.
+        </div>
+
+        <h3>What Could You Build?</h3>
+        <ul class="big-list">
+          <li>📖 A digital family recipe collection with photos</li>
+          <li>📅 A simple calendar for club meetings or church events</li>
+          <li>📇 An address book with birthdays and gift ideas</li>
+          <li>🧩 A trivia game about your family history</li>
+          <li>📝 A memoir page to share with grandchildren</li>
+          <li>🌱 A garden planner for your planting zone</li>
+        </ul>
+
+        <h3>Your Path from Idea to Working App</h3>
+        <div class="integration-path">
+          <div class="path-step">
+            <span class="path-week">Step 1</span>
+            <div class="path-content">
+              <h4>Write your idea on paper</h4>
+              <p>One sentence: "I want a website where my family can read Mom's recipes." Who will use it? What should they see first?</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Step 2</span>
+            <div class="path-content">
+              <h4>Pick a beginner-friendly tool</h4>
+              <p><strong>Cursor</strong> (cursor.com) — AI helps you build on your computer. <strong>Replit</strong> or <strong>Bolt</strong> — build in the browser, no install. Ask a tech-savvy family member which fits you.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Step 3</span>
+            <div class="path-content">
+              <h4>Describe, don't code</h4>
+              <p>Type: "Create a simple webpage with a cream background, large text, and 5 recipe cards with title, ingredients, and instructions." AI generates the first version.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Step 4</span>
+            <div class="path-content">
+              <h4>Refine in small steps</h4>
+              <p>"Make the text bigger." "Add a photo placeholder." "Change the title to Grandma's Kitchen." One change at a time — like editing a document.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Step 5</span>
+            <div class="path-content">
+              <h4>Share with family</h4>
+              <p>Ask AI: "How do I put this online so my family can visit it?" Follow the steps, or have a grandkid help with the final publish step.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Prompts to Start Building</h3>
+        <div class="prompt-copy">"I'm a beginner. Help me plan a simple family recipe website. List the pages I need and what each should contain. Use large, senior-friendly text."</div>
+        <div class="prompt-copy">"Build a single webpage that displays my 3 favorite recipes in large, easy-to-read cards. Warm colors, no small print."</div>
+        <div class="prompt-copy">"Explain like I'm new to computers: what is the difference between a website and an app, and which should I build first for a family address book?"</div>
+
+        <div class="info-box">
+          <strong>When to ask for help:</strong> Publishing online, passwords, and payments are good moments to involve a trusted family member. Building and editing? You can do more than you think.
+        </div>
+        <div class="button-row">
+          <button class="mac-button" data-open="health-body">Next: Health & Body →</button>
+          <button class="mac-button" data-open="explore-topics">← All Topics</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HEALTH & BODY ========== -->
+    <section class="mac-window hidden window-wide" id="health-body" style="top: 90px; left: 10%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Health & Body</span>
+        <button class="close-box" aria-label="Close window" data-close="health-body"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Support Your Health — AI Helps You Prepare</h2>
+        <p class="lead">AI is <strong>not</strong> a doctor. It can't diagnose, prescribe, or replace your medical team. What it <em>can</em> do is help you organize questions, understand paperwork, and plan gentle routines — so you arrive prepared and less stressed.</p>
+
+        <div class="alert-box alert-red">
+          <strong>Always consult your doctor</strong> for medical decisions. Use AI to prepare and organize — never to self-diagnose or change medications based on AI advice.
+        </div>
+
+        <h3>Safe Ways to Use AI for Health</h3>
+        <div class="tip-grid">
+          <div class="tip-block tip-green">
+            <h4>🩺 Doctor visit prep</h4>
+            <p>List your symptoms and ask AI to help organize questions for your doctor. Bring the list on paper.</p>
+          </div>
+          <div class="tip-block tip-blue">
+            <h4>📄 Explain medical bills</h4>
+            <p>Paste general terms (not account numbers!) and ask what "copay" or "EOB" means. Verify with your provider.</p>
+          </div>
+          <div class="tip-block tip-yellow">
+            <h4>🧘 Gentle movement</h4>
+            <p>Ask for seated stretches or short walks adapted to your mobility. Show your doctor before starting.</p>
+          </div>
+          <div class="tip-block tip-purple">
+            <h4>😴 Sleep routines</h4>
+            <p>Get ideas for a calming bedtime routine — no screens, gentle habits. Not a substitute for sleep medicine.</p>
+          </div>
+        </div>
+
+        <h3>4-Week Wellness Support Plan</h3>
+        <div class="integration-path">
+          <div class="path-step">
+            <span class="path-week">Week 1</span>
+            <div class="path-content">
+              <h4>Organize your health info</h4>
+              <p>Ask AI to create a template: medications, doctors, allergies, emergency contacts. Fill it in by hand. Keep a printed copy on the fridge.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Week 2</span>
+            <div class="path-content">
+              <h4>Prep for your next appointment</h4>
+              <p>Write what's been bothering you. AI helps turn it into clear questions. You stay in control of what you share.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Week 3</span>
+            <div class="path-content">
+              <h4>Add one gentle habit</h4>
+              <p>Ask for a 5-minute seated stretch routine or a short morning walk plan. Start small. Stop if anything hurts.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Week 4</span>
+            <div class="path-content">
+              <h4>Review with your doctor</h4>
+              <p>Bring AI-generated plans to your visit. Your doctor adjusts them for your actual health needs.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Prompts (never include SSN or account numbers)</h3>
+        <div class="prompt-copy">"Help me organize questions for my cardiologist about mild shortness of breath when climbing stairs. I am 72."</div>
+        <div class="prompt-copy">"Explain in plain English what a health insurance Explanation of Benefits usually shows — no personal info."</div>
+        <div class="prompt-copy">"Suggest a 10-minute gentle stretching routine I can do in a chair. I have arthritis in my knees."</div>
+
+        <div class="button-row">
+          <button class="mac-button" data-open="home-chores">Next: Home & Chores →</button>
+          <button class="mac-button" data-open="explore-topics">← All Topics</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HOME & CHORES ========== -->
+    <section class="mac-window hidden window-wide" id="home-chores" style="top: 75px; left: 14%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Home & Chores</span>
+        <button class="close-box" aria-label="Close window" data-close="home-chores"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Less Work Around the House, More Energy for Life</h2>
+        <p class="lead">Chores don't get easier with age — but planning does. AI helps you figure out meals, decode appliance manuals, organize closets without endless bending, and tackle home projects one step at a time.</p>
+
+        <h3>Where AI Saves Your Body</h3>
+        <ul class="big-list">
+          <li>🍳 <strong>Kitchen</strong> — recipes with what you have, fewer trips to the store</li>
+          <li>📦 <strong>Organizing</strong> — a plan before you lift boxes, so you work smarter</li>
+          <li>🔧 <strong>Repairs</strong> — understand if it's DIY or "call a pro" before you climb a ladder</li>
+          <li>🌻 <strong>Garden</strong> — planting schedules without reading dense gardening books</li>
+          <li>📖 <strong>Manuals</strong> — "Explain page 12 of this dishwasher manual in simple terms"</li>
+        </ul>
+
+        <h3>Step-by-Step: Organize One Room (Example)</h3>
+        <div class="step-cards">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h4>Tell AI your limits</h4>
+            <p>"I can only stand 20 minutes at a time and can't lift over 15 pounds."</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h4>Get a broken-down plan</h4>
+            <p>AI divides the closet into 15-minute sessions across a week — no marathon sorting days.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h4>Do one session, rest, repeat</h4>
+            <p>Check off each session. Progress without exhaustion.</p>
+          </div>
+        </div>
+
+        <h3>Prompts to Try</h3>
+        <div class="prompt-copy">"I have ground beef, onions, and pasta. Give me a one-pot recipe with minimal chopping."</div>
+        <div class="prompt-copy">"Help me organize my garage in four 20-minute sessions. I can't climb ladders. What order should I tackle things?"</div>
+        <div class="prompt-copy">"My smoke detector keeps chirping. List the most common causes and when I should call an electrician instead of fixing it myself."</div>
+        <div class="prompt-copy">"I'm in planting zone 6. What vegetables should I start indoors in March for a small raised bed?"</div>
+
+        <div class="button-row">
+          <button class="mac-button" data-open="memory-mind">Next: Memory & Mind →</button>
+          <button class="mac-button" data-open="explore-topics">← All Topics</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MEMORY & MIND ========== -->
+    <section class="mac-window hidden window-wide" id="memory-mind" style="top: 85px; left: 20%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Memory & Mind</span>
+        <button class="close-box" aria-label="Close window" data-close="memory-mind"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Keep Your Stories Alive — Lighten the Load on Memory</h2>
+        <p class="lead">Forgetting a name or losing a word is frustrating. AI can't replace your memories — but it can help you capture them, organize them, and turn fragments into beautiful stories your family will cherish.</p>
+
+        <h3>Projects You Can Start Today</h3>
+        <div class="tip-grid">
+          <div class="tip-block tip-yellow">
+            <h4>📔 Daily journal prompts</h4>
+            <p>Ask AI for one question each morning: "What made you smile today?" Write or dictate a few sentences.</p>
+          </div>
+          <div class="tip-block tip-orange">
+            <h4>📚 Life story chapters</h4>
+            <p>AI interviews you: "Tell me about your first job." Your answers become chapters of a memoir.</p>
+          </div>
+          <div class="tip-block tip-pink">
+            <h4>🖼️ Photo stories</h4>
+            <p>Describe a photo out loud. AI turns it into a caption or short story for a family album.</p>
+          </div>
+          <div class="tip-block tip-blue">
+            <h4>🧩 Stay curious</h4>
+            <p>Ask AI to explain topics you've always wondered about — history, science, your hometown's past.</p>
+          </div>
+        </div>
+
+        <h3>Your Memoir Project — 6 Gentle Steps</h3>
+        <div class="integration-path">
+          <div class="path-step">
+            <span class="path-week">1</span>
+            <div class="path-content"><h4>Pick a theme</h4><p>Childhood, career, love story, or "lessons I learned." One theme keeps it manageable.</p></div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">2</span>
+            <div class="path-content"><h4>Voice record 10 minutes</h4><p>Use your phone's voice memo. Talk freely — no editing while you speak.</p></div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">3</span>
+            <div class="path-content"><h4>Transcribe with AI</h4><p>Many phones transcribe automatically, or paste into AI: "Clean up this transcript but keep my voice."</p></div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">4</span>
+            <div class="path-content"><h4>Repeat weekly</h4><p>One short session per week. In 3 months you'll have a substantial document.</p></div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">5</span>
+            <div class="path-content"><h4>Organize into chapters</h4><p>Ask AI to suggest chapter titles and order based on your stories.</p></div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">6</span>
+            <div class="path-content"><h4>Share with family</h4><p>Print, email, or read aloud at a gathering. Your voice matters more than perfect grammar.</p></div>
+          </div>
+        </div>
+
+        <h3>Prompts</h3>
+        <div class="prompt-copy">"Give me 7 journal prompts about growing up in the 1960s. One per day, keep them simple."</div>
+        <div class="prompt-copy">"Interview me about my first job. Ask one question at a time and wait for my answer."</div>
+        <div class="prompt-copy">"I remember a road trip to Yellowstone in 1978. Ask me 5 questions to help me write the story."</div>
+
+        <div class="button-row">
+          <button class="mac-button" data-open="finances-paperwork">Next: Finances →</button>
+          <button class="mac-button" data-open="explore-topics">← All Topics</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FINANCES & PAPERWORK ========== -->
+    <section class="mac-window hidden window-wide" id="finances-paperwork" style="top: 95px; left: 16%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Finances & Paperwork</span>
+        <button class="close-box" aria-label="Close window" data-close="finances-paperwork"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Understand Paperwork Before You Decide</h2>
+        <p class="lead">Bills, insurance letters, and tax forms can feel like they're written in another language. AI helps translate jargon into plain English — so you know what questions to ask your accountant, lawyer, or financial advisor.</p>
+
+        <div class="alert-box alert-red">
+          <strong>Never share:</strong> Social Security numbers, bank account numbers, credit card numbers, or passwords with AI. Describe situations in general terms only.
+        </div>
+
+        <h3>What AI Can Help With (Safely)</h3>
+        <ul class="big-list">
+          <li>📄 Explaining what a bill or letter <em>means</em> (paste text, redact account numbers first)</li>
+          <li>✉️ Drafting dispute letters or inquiry emails for you to review and send</li>
+          <li>📋 Creating checklists for tax season — what documents to gather</li>
+          <li>❓ Listing questions to ask your financial advisor or insurance agent</li>
+          <li>🗂️ Organizing a filing system for important papers</li>
+        </ul>
+
+        <h3>Step-by-Step: Tackle a Confusing Bill</h3>
+        <div class="step-cards">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h4>Redact personal info</h4>
+            <p>Black out account numbers, SSN, and addresses before copying any text.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h4>Ask AI to explain</h4>
+            <p>"Explain this medical bill in plain English. What is each charge?"</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h4>Verify with the provider</h4>
+            <p>Call the billing department. Use AI's explanation to ask smarter questions.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">4</span>
+            <h4>Draft a letter if needed</h4>
+            <p>AI helps write a dispute or payment-plan request. You sign and mail it.</p>
+          </div>
+        </div>
+
+        <h3>Prompts (general terms only)</h3>
+        <div class="prompt-copy">"Explain the difference between Medicare Part A, B, C, and D in a simple table. No personal info."</div>
+        <div class="prompt-copy">"What documents should I gather before meeting with a tax preparer? I'm retired with a pension and Social Security."</div>
+        <div class="prompt-copy">"Help me write a polite letter requesting a payment plan for a medical bill. I'll fill in the amounts myself."</div>
+
+        <div class="button-row">
+          <button class="mac-button" data-open="hobbies-travel">Next: Hobbies & Travel →</button>
+          <button class="mac-button" data-open="explore-topics">← All Topics</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HOBBIES & TRAVEL ========== -->
+    <section class="mac-window hidden window-wide" id="hobbies-travel" style="top: 65px; left: 22%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Hobbies & Travel</span>
+        <button class="close-box" aria-label="Close window" data-close="hobbies-travel"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Adventure and Curiosity — At Your Pace</h2>
+        <p class="lead">Whether you're planning a trip with plenty of rest stops, tracing your family tree, or picking up watercolor at 70 — AI is a patient teacher that never rushes you.</p>
+
+        <h3>Travel Without the Overwhelm</h3>
+        <div class="integration-path">
+          <div class="path-step">
+            <span class="path-week">Step 1</span>
+            <div class="path-content"><h4>State your needs clearly</h4><p>"We need a trip with wheelchair access, afternoon rest time, and no more than 2 hours driving per day."</p></div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Step 2</span>
+            <div class="path-content"><h4>Get a day-by-day outline</h4><p>AI suggests pacing, meal stops, and accessible attractions. You choose what sounds fun.</p></div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Step 3</span>
+            <div class="path-content"><h4>Build a packing list</h4><p>Medications, comfort items, weather-appropriate clothes — customized to your destination.</p></div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Step 4</span>
+            <div class="path-content"><h4>Print key info</h4><p>Addresses, confirmation numbers (keep private!), emergency contacts on paper as backup.</p></div>
+          </div>
+        </div>
+
+        <h3>Hobbies AI Can Jump-Start</h3>
+        <div class="tip-grid">
+          <div class="tip-block tip-green">
+            <h4>🌳 Genealogy</h4>
+            <p>Organize family tree research, suggest records to search, explain historical context.</p>
+          </div>
+          <div class="tip-block tip-purple">
+            <h4>🎨 Art & crafts</h4>
+            <p>Beginner tutorials, supply lists, project ideas adapted for limited hand mobility.</p>
+          </div>
+          <div class="tip-block tip-blue">
+            <h4>📚 Book clubs</h4>
+            <p>Discussion questions, summaries, and "books like this one" recommendations.</p>
+          </div>
+          <div class="tip-block tip-orange">
+            <h4>🎵 Music</h4>
+            <p>Explain music theory simply, suggest practice routines for piano or guitar beginners.</p>
+          </div>
+        </div>
+
+        <h3>Prompts</h3>
+        <div class="prompt-copy">"Plan a 5-day trip to San Diego for two seniors. We need flat walking, good restaurants, and a rest break every afternoon."</div>
+        <div class="prompt-copy">"I'm starting genealogy. My grandfather was born in Cork, Ireland in 1923. Where should I begin looking for records?"</div>
+        <div class="prompt-copy">"I've never painted before. Give me a simple watercolor project I can finish in one sitting with basic supplies."</div>
+
+        <div class="button-row">
+          <button class="mac-button primary" data-open="explore-topics">← Back to All Topics</button>
+          <button class="mac-button" data-open="welcome-window">🏠 Welcome</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HIDDEN GEMS — DIDN'T KNOW TO ASK ========== -->
+    <section class="mac-window hidden window-wide" id="hidden-gems" style="top: 55px; left: 10%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Questions You Didn't Know to Ask</span>
+        <button class="close-box" aria-label="Close window" data-close="hidden-gems"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">AI Can Help With More Than You Think</h2>
+        <p class="lead">Many people only use AI for recipes or emails. Here are real situations where AI quietly makes life easier — especially when your body or spirit needs a break.</p>
+
+        <div class="gem-list">
+          <article class="gem-item">
+            <h3>😔 "I'm lonely but don't want to bother anyone"</h3>
+            <p>AI isn't a replacement for people — but it can help you <em>reach</em> people. Draft a text to an old friend, plan a weekly call schedule, or brainstorm community groups near you to try.</p>
+            <div class="prompt-copy">"Help me write a short, warm text to a friend I haven't spoken to in a year. Keep it casual, not guilt-inducing."</div>
+            <p class="gem-steps"><strong>Steps:</strong> 1) Draft message with AI → 2) Add one personal memory → 3) Send before you talk yourself out of it.</p>
+          </article>
+
+          <article class="gem-item">
+            <h3>👂 "Technology is hard with hearing or vision loss"</h3>
+            <p>Ask AI to explain phone settings step-by-step for larger text, louder alerts, or captions on video calls. Paste error messages (no passwords!) and ask what they mean in plain English.</p>
+            <div class="prompt-copy">"Explain step-by-step how to turn on closed captions during a FaceTime call on iPhone. Large print instructions, one step at a time."</div>
+            <p class="gem-steps"><strong>Eases:</strong> Less frustration squinting at manuals; fewer calls to family for basic settings.</p>
+          </article>
+
+          <article class="gem-item">
+            <h3>🚨 "Is this email or phone call a scam?"</h3>
+            <p>Describe the message <em>without</em> clicking links or sharing account numbers. AI can flag common red flags. Always verify with your bank directly using a number you look up yourself.</p>
+            <div class="prompt-copy">"Someone called saying my grandson is in jail and needs gift cards. Is this a known scam pattern? What should I do?"</div>
+            <p class="gem-steps"><strong>Steps:</strong> 1) Pause — never send money immediately → 2) Ask AI about the pattern → 3) Call family on a number you know → 4) Report to FTC if needed.</p>
+          </article>
+
+          <article class="gem-item">
+            <h3>📦 "We're downsizing after 40 years in the same house"</h3>
+            <p>AI helps you sort room-by-room, decide what to keep/donate/sell, and plan a timeline that doesn't exhaust you in one weekend.</p>
+            <div class="prompt-copy">"Help me plan downsizing a 3-bedroom home over 8 weeks. I can only work 2 hours per day. What order should I tackle rooms?"</div>
+          </article>
+
+          <article class="gem-item">
+            <h3>🕊️ "I'm grieving and can't find the words"</h3>
+            <p>AI can help draft sympathy cards, eulogy notes, or letters to family — starting points you edit with your heart. It won't replace a counselor; consider one if you're struggling deeply.</p>
+            <div class="prompt-copy">"Help me write a short eulogy for my brother who loved fishing and bad jokes. Warm, not formal. About 2 minutes when read aloud."</div>
+          </article>
+
+          <article class="gem-item">
+            <h3>💊 "I manage pills for two people and I'm overwhelmed"</h3>
+            <p>AI helps create printable medication schedule templates and doctor visit question lists. Never ask AI to change doses — only to organize what doctors already prescribed.</p>
+            <div class="prompt-copy">"Create a simple daily medication chart template with columns for morning, noon, evening, and bedtime. I'll fill in the names myself."</div>
+            <p class="gem-steps"><strong>See also:</strong> <button class="inline-link" data-open="caregiving">Caregiving guide →</button></p>
+          </article>
+
+          <article class="gem-item">
+            <h3>🧓 "I want to volunteer but don't know where to start"</h3>
+            <p>Describe your mobility, interests, and time available. AI suggests types of volunteer work and questions to ask organizations.</p>
+            <div class="prompt-copy">"I'm 68, can drive, and love reading. What volunteer opportunities usually suit someone with those interests? I have 4 hours per week."</div>
+          </article>
+
+          <article class="gem-item">
+            <h3>📱 "My grandkid tried to teach me and I felt stupid"</h3>
+            <p>AI is infinitely patient. Ask the same question ten times. No eye-rolling. Start with: "Explain this like I've never used a smartphone before."</p>
+            <div class="prompt-copy">"Explain how to send a photo in a text message on Android. Go slowly. One step per line. No jargon."</div>
+          </article>
+        </div>
+
+        <div class="button-row">
+          <button class="mac-button" data-open="caregiving">Caregiving Guide →</button>
+          <button class="mac-button" data-open="explore-topics">← All Topics</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CAREGIVING ========== -->
+    <section class="mac-window hidden window-wide" id="caregiving" style="top: 75px; left: 14%;">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Caregiving with AI's Help</span>
+        <button class="close-box" aria-label="Close window" data-close="caregiving"></button>
+      </div>
+      <div class="window-content scrollable">
+        <h2 class="color-cycle">Support Others Without Burning Out</h2>
+        <p class="lead">Caring for a spouse, parent, or partner is exhausting — physically and emotionally. AI can't provide care, but it can reduce the paperwork, planning, and mental load so you have energy left for what matters.</p>
+
+        <div class="alert-box alert-red">
+          <strong>AI is not a nurse or doctor.</strong> Never change medications based on AI. Use it to organize, prepare, and communicate — then rely on medical professionals for health decisions.
+        </div>
+
+        <h3>Where Caregivers Use AI Most</h3>
+        <div class="tip-grid">
+          <div class="tip-block tip-blue">
+            <h4>📋 Care logs</h4>
+            <p>Daily templates: mood, appetite, sleep, symptoms to report at the next visit.</p>
+          </div>
+          <div class="tip-block tip-green">
+            <h4>🏥 Appointment prep</h4>
+            <p>Organize symptoms chronologically so nothing gets forgotten in a 15-minute visit.</p>
+          </div>
+          <div class="tip-block tip-pink">
+            <h4>✉️ Family updates</h4>
+            <p>Draft group emails to siblings: "Here's this week's update on Mom."</p>
+          </div>
+          <div class="tip-block tip-yellow">
+            <h4>🍽️ Special diets</h4>
+            <p>Meals adapted for diabetes, low-sodium, or swallowing difficulties — verify with a dietitian.</p>
+          </div>
+        </div>
+
+        <h3>Your 4-Week Caregiver Support Plan</h3>
+        <div class="integration-path">
+          <div class="path-step">
+            <span class="path-week">Week 1</span>
+            <div class="path-content">
+              <h4>Create one shared document</h4>
+              <p>Ask AI for a template: doctors, medications, allergies, emergency contacts, insurance phone numbers. Print two copies.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Week 2</span>
+            <div class="path-content">
+              <h4>Start a simple daily log</h4>
+              <p>Three lines per day: how they slept, what they ate, anything unusual. Bring the log to appointments.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Week 3</span>
+            <div class="path-content">
+              <h4>Plan respite time</h4>
+              <p>Ask AI to help you schedule YOUR breaks — even 30 minutes. Caregivers who rest give better care.</p>
+            </div>
+          </div>
+          <div class="path-step">
+            <span class="path-week">Week 4</span>
+            <div class="path-content">
+              <h4>Coordinate family</h4>
+              <p>Draft a rotating schedule for visits, errands, or phone check-ins so the load is shared.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Prompts for Caregivers</h3>
+        <div class="prompt-copy">"Create a one-page caregiver handoff template: sleep, meals, medications given, mood, concerns. Simple checkboxes."</div>
+        <div class="prompt-copy">"Help me write an email to my three siblings asking for a shared Google Doc to track Mom's appointments."</div>
+        <div class="prompt-copy">"My husband has dementia and repeats the same questions. Suggest 5 calm responses I can use without getting frustrated."</div>
+        <div class="prompt-copy">"List questions I should ask a home health aide agency before hiring someone."</div>
+
+        <div class="info-box">
+          <strong>You matter too.</strong> If you're exhausted, anxious, or isolated, talk to your doctor. AI helps with logistics — human support helps with the weight of caring.
+        </div>
+
+        <div class="button-row">
+          <button class="mac-button" data-open="hidden-gems">← Didn't Know to Ask</button>
+          <button class="mac-button" data-open="explore-topics">All Topics</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRINTABLE CHEAT SHEET ========== -->
+    <section class="mac-window hidden window-wide" id="cheat-sheet" style="top: 40px; left: 50%; transform: translateX(-50%);">
+      <div class="window-titlebar active">
+        <div class="titlebar-stripes"></div>
+        <span class="window-title">Quick Reference Cheat Sheet</span>
+        <button class="close-box" aria-label="Close window" data-close="cheat-sheet"></button>
+      </div>
+      <div class="window-content scrollable printable-area" id="printable-content">
+        <div class="print-toolbar no-print">
+          <button class="mac-button primary" id="print-btn">🖨️ Print This Page</button>
+          <p class="print-hint">Tip: Tape this next to your computer, or save as PDF from the print dialog.</p>
+        </div>
+
+        <h2 class="cheat-title">AI Quick Reference — Keep This Handy</h2>
+
+        <div class="cheat-section">
+          <h3>🚀 Getting Started (3 Steps)</h3>
+          <ol class="cheat-list">
+            <li>Go to <strong>chat.openai.com</strong>, <strong>claude.ai</strong>, or <strong>gemini.google.com</strong></li>
+            <li>Sign up with email (free versions work great)</li>
+            <li>Type a question in the box at the bottom — like texting a friend</li>
+          </ol>
+        </div>
+
+        <div class="cheat-section cheat-danger">
+          <h3>🛑 NEVER Share With AI</h3>
+          <ul class="cheat-list">
+            <li>Social Security number</li>
+            <li>Passwords or PINs</li>
+            <li>Bank account or credit card numbers</li>
+            <li>Full medical records with ID numbers</li>
+          </ul>
+        </div>
+
+        <div class="cheat-section">
+          <h3>✅ 10 Prompts That Work Every Time</h3>
+          <ol class="cheat-list numbered-prompts">
+            <li>"Explain this in simple terms: [paste text]"</li>
+            <li>"Make this shorter and friendlier: [paste draft]"</li>
+            <li>"Help me write a thank-you note for [occasion]"</li>
+            <li>"Plan 5 easy dinners for two using [ingredients I have]"</li>
+            <li>"What questions should I ask my doctor about [symptom]?"</li>
+            <li>"Summarize this article in 3 bullet points: [paste]"</li>
+            <li>"Explain step-by-step, like I'm new to computers: [task]"</li>
+            <li>"Give me 3 different options for [decision]"</li>
+            <li>"Is this a common scam pattern? [describe, no personal info]"</li>
+            <li>"Help me organize this into a checklist: [brain dump]"</li>
+          </ol>
+        </div>
+
+        <div class="cheat-section">
+          <h3>💬 Magic Follow-Up Phrases</h3>
+          <p class="cheat-inline">"Shorter please" · "More formal" · "Explain again, more simply" · "Give me an example" · "What should I do first?"</p>
+        </div>
+
+        <div class="cheat-section">
+          <h3>🧠 Remember</h3>
+          <ul class="cheat-list">
+            <li>AI can be wrong — double-check important facts</li>
+            <li>Not a doctor, lawyer, or financial advisor</li>
+            <li>Use voice 🎤 on phone if typing is hard</li>
+            <li>Start a "New Chat" for sensitive topics</li>
+            <li>When stuck, ask a family member — no shame in that</li>
+          </ul>
+        </div>
+
+        <p class="cheat-footer">AI for Boomers · ai-for-boomers · Print and share freely</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- File dropdown -->
+  <div class="dropdown-menu hidden" id="file-menu">
+    <button data-open="cheat-sheet">📄 Cheat Sheet</button>
+    <button id="file-print-btn">🖨️ Print Cheat Sheet</button>
+    <button data-open="welcome-window">🏠 Welcome</button>
+  </div>
+
+  <!-- Topics dropdown -->
+  <div class="dropdown-menu hidden" id="topics-menu">
+    <button data-open="explore-topics">✨ All Life Topics</button>
+    <button data-open="daily-life">Daily Life</button>
+    <button data-open="loved-ones">Loved Ones</button>
+    <button data-open="build-apps">Build Apps</button>
+    <button data-open="health-body">Health & Body</button>
+    <button data-open="home-chores">Home & Chores</button>
+    <button data-open="memory-mind">Memory & Mind</button>
+    <button data-open="finances-paperwork">Finances & Paperwork</button>
+    <button data-open="hobbies-travel">Hobbies & Travel</button>
+    <button data-open="hidden-gems">Didn't Know to Ask</button>
+    <button data-open="caregiving">Caregiving</button>
+    <button data-open="cheat-sheet">📄 Cheat Sheet</button>
+  </div>
+  <div class="dropdown-menu hidden" id="help-menu">
+    <button data-open="explore-topics">✨ Explore Life Topics</button>
+    <button data-open="what-is-ai">What is AI?</button>
+    <button data-open="getting-started">Getting Started</button>
+    <button data-open="chat-guide">How to Chat</button>
+    <button data-open="tips">Tips & Tricks</button>
+    <button data-open="safety">Stay Safe</button>
+    <button data-open="glossary">Glossary</button>
+    <button data-open="cheat-sheet">📄 Cheat Sheet</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
